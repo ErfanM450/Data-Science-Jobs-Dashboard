@@ -16,10 +16,26 @@
 
 این پروژه از مجموعه‌داده‌ای شامل آگهی‌های شغلی مرتبط با حوزه داده در سال ۲۰۲۴ استفاده می‌کند.
 
-- **منبع داده (Data Source):** [تکمیل شود: نام مجموعه‌داده و لینک منبع]
+- **منبع داده (Data Source):** [Luke Barrousse github](https://drive.google.com/drive/folders/1DWmAUNAuamqinMvpQiko_bZzXKG7JEr5)
 - **بازه زمانی (Time Period):** سال ۲۰۲۴
-- **تعداد رکوردها (Number of Records):** [تکمیل شود: تعداد آگهی‌های شغلی]
-- **فیلدهای اصلی داده (Key Data Fields):** [تکمیل شود: ستون‌های اصلی موجود در مجموعه‌داده]
+- **تعداد رکوردها (Number of Records):** 478895
+- **فیلدهای اصلی داده (Key Data Fields):** 
+
+| Column Name | Persian Description |
+|---|---|
+| Job Title | عنوان شغلی |
+| Job Location | موقعیت جغرافیایی شغل |
+| Job Via | پلتفرم انتشار آگهی شغلی |
+| Schedule Type | نوع همکاری |
+| Work From Home | امکان دورکاری |
+| Job Posted Date | تاریخ انتشار آگهی شغلی |
+| Degree Needed | مدرک تحصیلی موردنیاز |
+| Health Insurance | بیمه درمانی |
+| Yearly Salary | میانگین حقوق سالانه (میانگین بازه حقوق) |
+| Hourly Salary | میانگین حقوق ساعتی (میانگین بازه حقوق) |
+| Company Name | نام شرکت |
+| Job Skills | مهارت‌های موردنیاز شغل |
+| Is Senior | ارشد بودن موقعیت شغلی |
 
 این مجموعه‌داده شامل اطلاعاتی مانند عناوین شغلی، تخمین حقوق و دستمزد، موقعیت‌های جغرافیایی و ویژگی‌های مرتبط با شرایط استخدام است.
 
@@ -162,10 +178,23 @@ The goal is to help users better understand the data job market and make more in
 
 This project uses a dataset containing data-related job postings from 2024.
 
-- **Data Source:** [TO COMPLETE: Dataset name and source URL]
+- **Data Source:** [Luke Barrousse github](https://drive.google.com/drive/folders/1DWmAUNAuamqinMvpQiko_bZzXKG7JEr5)]
 - **Time Period:** 2024
-- **Number of Records:** [TO COMPLETE: Number of job postings]
-- **Key Data Fields:** [TO COMPLETE: Main columns available in your dataset]
+- **Number of Records:** 478895
+- **Key Data Fields:** 
+- `Job Title`
+- `Job Location`
+- `Job Via`
+- `Schedule Type`
+- `Work From Home`
+- `Job Posted Date`
+- `Degree Needed`
+- `Health Insurance`
+- `Yearly Salary`
+- `Hourly Salary`
+- `Company Name`
+- `Job Skills`
+- `Is Senior`
 
 The dataset includes information such as job titles, salary estimates, locations, and employment characteristics.
 
